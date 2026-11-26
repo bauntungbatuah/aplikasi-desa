@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistem Administrasi Desa</title>
+  <meta name="description" content="Aplikasi administrasi desa internal: data penduduk, keluarga, surat, laporan, dan backup.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%230f2a4a' d='M12 2l9 4v6c0 5-3.8 9.4-9 10-5.2-.6-9-5-9-10V6l9-4z'/%3E%3C/svg%3E">
+
+  <!-- Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Ikon -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <!-- Gaya -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="app-shell">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-logo"><i class="fa-solid fa-landmark"></i></div>
+        <div class="brand-text">
+          <strong>Admin Desa</strong>
+          <span id="brand-desa">Sistem Administrasi</span>
+        </div>
+        <button class="sidebar-close" id="sidebar-close" aria-label="Tutup menu"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <nav class="menu" id="menu-list"><!-- dirender core.js --></nav>
+      <div class="sidebar-foot">
+        <button class="btn-logout" id="btn-logout"><i class="fa-solid fa-right-from-bracket"></i> Keluar</button>
+      </div>
+    </aside>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <!-- Konten -->
+    <div class="main">
+      <header class="topbar">
+        <button class="icon-btn" id="btn-menu" aria-label="Buka menu"><i class="fa-solid fa-bars"></i></button>
+        <div class="topbar-title">
+          <h1 id="page-title">Dashboard</h1>
+          <p id="page-subtitle">Ringkasan pelayanan desa</p>
+        </div>
+        <div class="topbar-user">
+          <div class="user-chip">
+            <span class="user-avatar" id="user-avatar">A</span>
+            <div class="user-meta">
+              <strong id="user-name">-</strong>
+              <span id="user-role">-</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="content" id="view"><!-- dirender views.js --></main>
+    </div>
+  </div>
+
+  <!-- Modal & Toast -->
+  <div class="modal-root" id="modal-root"></div>
+  <div class="toast-root" id="toast-root"></div>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/views.js"></script>
+</body>
+</html>

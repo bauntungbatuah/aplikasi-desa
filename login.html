@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Masuk — Sistem Administrasi Desa</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%230f2a4a' d='M12 2l9 4v6c0 5-3.8 9.4-9 10-5.2-.6-9-5-9-10V6l9-4z'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/login.css">
+</head>
+<body>
+  <div class="login-bg">
+    <div class="blob blob-a"></div>
+    <div class="blob blob-b"></div>
+
+    <div class="login-card glass">
+      <div class="login-head">
+        <div class="login-logo"><i class="fa-solid fa-landmark"></i></div>
+        <h1>Admin Desa</h1>
+        <p>Masuk untuk mengelola data penduduk, surat, dan laporan pelayanan.</p>
+      </div>
+
+      <div class="alert alert-warn hidden" id="config-warning">
+        <i class="fa-solid fa-triangle-exclamation"></i>
+        <span>URL backend belum diisi pada <code>config.js</code>. Hubungi administrator.</span>
+      </div>
+      <div class="alert alert-error hidden" id="login-error"></div>
+
+      <form id="login-form" autocomplete="off">
+        <label class="field">
+          <span>Username</span>
+          <div class="input-wrap">
+            <i class="fa-solid fa-user"></i>
+            <input type="text" id="username" placeholder="Username" required autocomplete="username">
+          </div>
+        </label>
+        <label class="field">
+          <span>Password</span>
+          <div class="input-wrap">
+            <i class="fa-solid fa-lock"></i>
+            <input type="password" id="password" placeholder="Password" required autocomplete="current-password">
+          </div>
+        </label>
+        <button type="submit" class="btn-login" id="btn-login">
+          <span class="btn-label"><i class="fa-solid fa-right-to-bracket"></i> Masuk</span>
+          <span class="spinner hidden"></span>
+        </button>
+      </form>
+
+      <p class="login-foot">Akun diterbitkan oleh Super Admin desa. Jangan membagikan password Anda.</p>
+    </div>
+  </div>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/login.js"></script>
+</body>
+</html>

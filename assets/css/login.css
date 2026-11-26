@@ -1,0 +1,103 @@
+/* login.css — Halaman masuk, tema navy + amber, efek kaca ringan */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --navy-950: #0b1c33;
+  --navy-900: #0f2a4a;
+  --navy-800: #16385f;
+  --amber-500: #f59e0b;
+  --amber-400: #fbbf24;
+  --text: #1f2937;
+  --muted: #64748b;
+  --line: rgba(255,255,255,.14);
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  min-height: 100vh;
+  color: var(--text);
+  background: linear-gradient(160deg, #0b1c33 0%, #0f2a4a 45%, #123a66 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.login-bg { position: relative; width: 100%; max-width: 460px; }
+
+.blob { position: absolute; border-radius: 50%; filter: blur(80px); opacity: .35; z-index: 0; }
+.blob-a { width: 260px; height: 260px; background: var(--amber-500); top: -90px; left: -70px; }
+.blob-b { width: 300px; height: 300px; background: #2563eb; bottom: -110px; right: -80px; }
+
+.glass {
+  position: relative;
+  z-index: 1;
+  background: rgba(255,255,255,.10);
+  backdrop-filter: blur(22px) saturate(160%);
+  -webkit-backdrop-filter: blur(22px) saturate(160%);
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  padding: 36px 32px;
+  box-shadow: 0 24px 60px rgba(0,0,0,.35), inset 0 1px 0 rgba(255,255,255,.18);
+}
+
+.login-head { text-align: center; margin-bottom: 26px; }
+.login-logo {
+  width: 60px; height: 60px; margin: 0 auto 16px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, var(--amber-400), var(--amber-500));
+  color: var(--navy-950);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 26px;
+  box-shadow: 0 10px 26px rgba(245,158,11,.4);
+}
+.login-head h1 { color: #fff; font-size: 24px; font-weight: 800; letter-spacing: .3px; }
+.login-head p { color: rgba(226,232,240,.78); font-size: 14px; margin-top: 8px; line-height: 1.6; }
+
+.alert {
+  display: flex; gap: 10px; align-items: flex-start;
+  padding: 12px 14px; border-radius: 12px; font-size: 13px; margin-bottom: 16px;
+}
+.alert-error { background: rgba(220,38,38,.18); border: 1px solid rgba(248,113,113,.4); color: #fecaca; }
+.alert-warn { background: rgba(245,158,11,.14); border: 1px solid rgba(251,191,36,.35); color: #fde68a; }
+.alert code { background: rgba(0,0,0,.25); padding: 1px 6px; border-radius: 6px; }
+.hidden { display: none !important; }
+
+.field { display: block; margin-bottom: 16px; }
+.field span { display: block; color: rgba(226,232,240,.85); font-size: 13px; font-weight: 600; margin-bottom: 8px; }
+.input-wrap {
+  display: flex; align-items: center; gap: 12px;
+  background: rgba(255,255,255,.08);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 0 14px;
+  transition: border-color .2s, background .2s;
+}
+.input-wrap:focus-within { border-color: var(--amber-400); background: rgba(255,255,255,.12); }
+.input-wrap i { color: rgba(226,232,240,.6); width: 16px; }
+.input-wrap input {
+  flex: 1; background: transparent; border: 0; outline: 0;
+  color: #fff; font-size: 15px; padding: 13px 0; font-family: inherit;
+}
+.input-wrap input::placeholder { color: rgba(226,232,240,.45); }
+
+.btn-login {
+  width: 100%; border: 0; cursor: pointer;
+  background: linear-gradient(135deg, var(--amber-400), var(--amber-500));
+  color: var(--navy-950); font-weight: 800; font-size: 15px;
+  padding: 15px; border-radius: 14px;
+  display: flex; align-items: center; justify-content: center; gap: 10px;
+  box-shadow: 0 12px 28px rgba(245,158,11,.35);
+  transition: transform .2s, box-shadow .2s;
+}
+.btn-login:hover { transform: translateY(-2px); box-shadow: 0 16px 34px rgba(245,158,11,.45); }
+.btn-login:disabled { opacity: .7; cursor: not-allowed; transform: none; }
+
+.spinner {
+  width: 16px; height: 16px; border-radius: 50%;
+  border: 2px solid rgba(0,0,0,.25); border-top-color: var(--navy-950);
+  animation: spin .8s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.login-foot { margin-top: 20px; text-align: center; color: rgba(226,232,240,.55); font-size: 12px; line-height: 1.6; }
