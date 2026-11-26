@@ -10,7 +10,7 @@
  */
 const APP_CONFIG = {
   // Contoh format: https://script.google.com/macros/s/AKfycbxxxxxxxxxxxx/exec
-  API_URL: 'https://script.google.com/macros/s/AKfycby4W6yi3r_eT5VMlBOa3z7MzH5j_MOj-capAGqJB21jidrPTciKPNj2ck32kir7cyqx/exec',
+  API_URL: 'https://script.google.com/macros/s/AKfycbzIRa5gUtTPcn6lZRn2RKz66XgPMrWnv5mQr1B3iHtQSPTzl0Dm4vr600U2rXjYe8dK/exec',
 
   APP_NAME: 'Sistem Administrasi Desa',
   APP_VERSION: '1.0.0',
